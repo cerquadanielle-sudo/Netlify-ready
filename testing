@@ -1,0 +1,22 @@
+<form name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html" class="form">
+  <input type="hidden" name="form-name" value="quote" />
+  <p style="display:none"><label>Don’t fill this out: <input name="bot-field" /></label></p>
+
+  <label><input name="name" autocomplete="name" required placeholder="Full name"></label>
+  <div style="display:grid;gap:12px;grid-template-columns:1fr">
+    <label><input name="email" type="email" required placeholder="Email"></label>
+    <label><input name="phone" type="tel" placeholder="Phone"></label>
+  </div>
+  <label>
+    <select name="coverage" required>
+      <option value="">What do you need coverage for?</option>
+      <option>General Liability (Contractors)</option>
+      <option>Barndominium / Specialty Home</option>
+      <option>Commercial Auto</option>
+      <option>Workers’ Comp</option>
+      <option>Other / Not sure</option>
+    </select>
+  </label>
+  <label><textarea name="notes" rows="3" placeholder="Anything we should know?"></textarea></label>
+  <button class="btn btn-accent" type="submit">Get my quote</button>
+</form>
